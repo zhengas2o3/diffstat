@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "diffstat"
+version = "0.1.0"
+description = "Summarize unified diffs and git patches with visual per-file bars, extension breakdowns and hunk hotspots. Zero dependencies."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+keywords = ["diff", "git", "patch", "code-review", "cli"]
+
+[project.scripts]
+diffstat = "diffstat.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["diffstat*"]
